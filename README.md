@@ -1,6 +1,6 @@
 # hantek6022bl-ops
 
-[ZCode](https://zcode.ai) Agent 技能：**Hantek 6022BL / 6022BE 虚拟示波器与 16 通道逻辑分析仪的自动化操作手册**。
+通用 **Agent Skill**（SKILL.md 规范）：**Hantek 6022BL / 6022BE 虚拟示波器与 16 通道逻辑分析仪的自动化操作手册**。兼容 Claude Code、Codex、ZCode 等支持 Agent Skills 规范的智能编程 Agent。
 
 Hantek6022BL 是 USB 供电（无外部电源）的 PC 虚拟仪器，同一硬件两种工作模式，由启动器 **"Multi function virtual signal analyzer"** 选择：
 
@@ -30,13 +30,16 @@ references/
 
 ## 安装
 
-复制本目录到 Agent 技能目录：
+把本仓库克隆/复制为对应 Agent 的技能目录（保持目录名 `hantek6022bl-ops`）：
 
-```
-Windows:  C:\Users\<you>\.zcode\skills\hantek6022bl-ops\
-```
+| Agent | 技能目录 | 接入方式 |
+|---|---|---|
+| Claude Code | `~/.claude/skills/hantek6022bl-ops/` | 原生支持，自动发现 |
+| ZCode | `~/.zcode/skills/hantek6022bl-ops/` | 原生支持，自动发现 |
+| Codex CLI | 暂无原生 skills 机制 | 把 `SKILL.md` 要点并入你的 `AGENTS.md`，或使用社区 skills 适配器 |
+| 其它支持 SKILL.md 规范的 Agent | 按 Agent 文档放置 | 或直接把 `SKILL.md` 作为上下文提供给 Agent |
 
-之后在会话中提到 Hantek / 6022BL / 示波器 / 波形测量 等，即自动触发；或直接调用 `/hantek6022bl-ops`。
+Claude Code / ZCode 中，会话提到 Hantek / 6022BL / 示波器 / 波形测量 等即自动触发，也可 `/hantek6022bl-ops` 手动调用。
 
 ## 说明
 
