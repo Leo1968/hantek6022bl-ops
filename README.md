@@ -42,3 +42,9 @@ Windows:  C:\Users\<you>\.zcode\skills\hantek6022bl-ops\
 
 - `references/HT6022BL_SDK/` 为 **Hantek 官方网站公开发布的 SDK**，版权归 Hantek 所有，此处仅随技能分发以便开箱即用（已剔除编译中间产物）。最新版本请以 [hantek.com](https://www.hantek.com) 官网为准。
 - 仅清理了编译垃圾（*.pch/*.obj/*.ncb 等），SDK 源码示例与二进制保持原样。
+
+## License
+
+本仓库技能自创内容（`SKILL.md`、`scripts/`、`references/*.md`）以 [MIT](LICENSE) 协议发布。
+
+`references/HT6022BL_SDK/` 目录下的 Hantek 官方 SDK（DLL/LIB/手册/示例）**不属于 MIT 协议范围**，版权归 Hantek 所有，仅按官网原样分发。
