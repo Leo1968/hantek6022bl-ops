@@ -1,0 +1,12 @@
+# compiler / IDE junk (excluded from upload)
+*.pch
+*.ncb
+*.opt
+*.obj
+*.idb
+*.aps
+*.clw
+*.vbw
+*.scc
+*.exe
+*.res
